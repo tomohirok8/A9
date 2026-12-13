@@ -1,6 +1,7 @@
 ---
 name: web-clipper
 description: WebページをYAMLフロントマター付きのMarkdownノートとして保存する（Obsidian Web Clipper相当）。ユーザーがURLや開いているブラウザのページについて「クリップして」「保存して」「Markdownにして」「Obsidianに入れて」「あとで読めるように残して」と頼んだとき、選択範囲だけの保存、ログインが必要なページの保存、複数URLの一括保存のときに使う。Clip, save or archive a web page, article, browser tab or selection as a Markdown note, even if the user does not say "clip". ページ内容について質問に答えるだけで、ファイルに残さない場合は使わない。
+license: MIT
 compatibility: Python 3.9以上（標準ライブラリのみ、pip不要）。URLの取得にはネットワーク接続が必要。--render にはChrome、Chromium、Edgeのいずれかが必要。
 ---
 
