@@ -1,0 +1,6 @@
+# クリップしたノート（第三者の記事を含む）
+clippings/
+
+__pycache__/
+*.pyc
+.DS_Store

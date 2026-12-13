@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "0.1.0",
+  "name": "research",
+  "noteNameFormat": "{{date|date:\"YYYY-MM-DD\"}} {{title}}",
+  "path": "",
+  "noteContentFormat": "## 要約\n\n{{summary}}\n\n## ハイライト\n\n{{highlights|list}}\n\n## 本文\n\n{{content}}",
+  "properties": [
+    {
+      "name": "title",
+      "value": "{{title}}",
+      "type": "text"
+    },
+    {
+      "name": "source",
+      "value": "{{url}}",
+      "type": "text"
+    },
+    {
+      "name": "author",
+      "value": "{{author}}",
+      "type": "multitext"
+    },
+    {
+      "name": "published",
+      "value": "{{published}}",
+      "type": "date"
+    },
+    {
+      "name": "created",
+      "value": "{{date|date:\"YYYY-MM-DD\"}}",
+      "type": "date"
+    },
+    {
+      "name": "site",
+      "value": "{{site}}",
+      "type": "text"
+    },
+    {
+      "name": "words",
+      "value": "{{words}}",
+      "type": "number"
+    },
+    {
+      "name": "description",
+      "value": "{{description}}",
+      "type": "text"
+    },
+    {
+      "name": "tags",
+      "value": "clippings",
+      "type": "multitext"
+    }
+  ],
+  "triggers": []
+}
